@@ -79,8 +79,7 @@
 ## 📊 Estatísticas no GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hebertlago&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hebertlago&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br&hide=php,java" alt="Linguagens mais usadas">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hebertlago&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br&hide=html,css,php,java&langs_count=6&card_width=400" alt="Linguagens mais usadas">
 </p>
 
 ---
